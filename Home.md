@@ -1,4 +1,4 @@
-# Welcome to the DES_Hardware_Accelerator wiki!
+# Welcome to the DES Hardware Accelerator wiki!
 
 Hardware acceleration combines the flexibility of general-purpose processors, such as CPUs, with the efficiency of fully customized hardware, such as GPUs and ASICs, increasing efficiency by orders of magnitude when any application is implemented higher up the hierarchy of digital computing systems. They allow complex tasks such as computer vision or cryptography to be performed under a very tight power budget in low-power computing. Without a dedicated accelerator, these tasks would not be feasible especially in encryption algorithms such as DES (Data Encryption Standard). This is achieved by means 
 of pipelining and parallelism of the design using Verilog.
